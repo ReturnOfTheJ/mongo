@@ -15,9 +15,9 @@ http_archive(
 # GoogleTest/GoogleMock framework. Used by most unit-tests.
 http_archive(
      name = "com_google_googletest",
-     urls = ["https://github.com/google/googletest/archive/b4d4438df9479675a632b2f11125e57133822ece.zip"],  # 2018-07-16
-     strip_prefix = "googletest-b4d4438df9479675a632b2f11125e57133822ece",
-     sha256 = "5aaa5d566517cae711e2a3505ea9a6438be1b37fcaae0ebcb96ccba9aa56f23a",
+     urls = ["https://github.com/google/googletest/archive/4d92401b26ef192855e3604714c9b03a243c8526.zip"],  # 2018-07-16
+     strip_prefix = "googletest-4d92401b26ef192855e3604714c9b03a243c8526",
+     sha256 = "0dae614cc271379769d77060caf55143542571c57e3a5e73af149a3bc0ae839c",
 )
 
 # Google benchmark.
